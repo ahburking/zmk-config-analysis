@@ -1,0 +1,6 @@
+if SHIELD_ANALYSIS
+
+config ZMK_KEYBOARD_NAME
+    default "analysis"
+
+endif
